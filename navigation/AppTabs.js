@@ -9,9 +9,9 @@ const Tab = createBottomTabNavigator();
 export default function AppTabs() {
   return (
     <Tab.Navigator>
-      <Tab.Screen name="Home" component={HomeScreen} />
-      <Tab.Screen name="Contact" component={ContactScreen} />
-      <Tab.Screen name="About" component={AboutScreen} />
+      <Tab.Screen name="Home" component={HomeScreen} options={{ title: "Inicio" }} />
+      <Tab.Screen name="Contact" component={ContactScreen} options={{ title: "Contacto" }} />
+      <Tab.Screen name="About" component={AboutScreen} options={{ title: "Acerca de" }} />
     </Tab.Navigator>
   );
 }
